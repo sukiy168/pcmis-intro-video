@@ -2,6 +2,12 @@ node_modules
 dist
 .DS_Store
 .env
+.venv-f5
+tmp
+public
+render
+__pycache__
+*.pyc
 
 # Ignore the output video from Git but not videos you import into src/.
 out

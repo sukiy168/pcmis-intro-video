@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>公共工程數位賦能教育訓練影片</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #172033;
+        --muted: #657189;
+        --line: #d9e0ea;
+        --brand: #176b87;
+        --accent: #f4b942;
+        --bg: #f7f9fc;
+        --panel: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC",
+          "PingFang TC", "Microsoft JhengHei", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+      }
+
+      main {
+        width: min(1120px, calc(100vw - 32px));
+        margin: 0 auto;
+        padding: 36px 0 48px;
+      }
+
+      header {
+        margin-bottom: 22px;
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        color: var(--brand);
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(28px, 4vw, 44px);
+        line-height: 1.18;
+        letter-spacing: 0;
+      }
+
+      .summary {
+        max-width: 760px;
+        margin: 14px 0 0;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.7;
+      }
+
+      .video-shell {
+        overflow: hidden;
+        background: #0f172a;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: 0 18px 44px rgba(31, 48, 78, 0.14);
+      }
+
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #111827;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        margin-top: 18px;
+      }
+
+      a.button {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+        justify-content: center;
+        padding: 0 18px;
+        border-radius: 6px;
+        background: var(--brand);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      a.secondary {
+        background: #fff;
+        color: var(--ink);
+        border: 1px solid var(--line);
+      }
+
+      .meta {
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.7;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">115年度公共工程數位賦能推廣及教育訓練</p>
+        <h1>P(C)MIS 觀念說明影片</h1>
+        <p class="summary">
+          完整版影片，依簡報架構製作，搭配旁白、簡報畫面與背景配樂。
+        </p>
+      </header>
+
+      <section class="video-shell" aria-label="影片播放器">
+        <video controls preload="metadata" poster="">
+          <source
+            src="https://github.com/sukiy168/pcmis-intro-video/releases/download/v1.0.0/pcmis_intro_full_f5_thin_b.mp4"
+            type="video/mp4"
+          />
+          您的瀏覽器不支援影片播放，請使用下方連結下載影片。
+        </video>
+      </section>
+
+      <div class="actions">
+        <a
+          class="button"
+          href="https://github.com/sukiy168/pcmis-intro-video/releases/download/v1.0.0/pcmis_intro_full_f5_thin_b.mp4"
+        >
+          下載完整版影片
+        </a>
+        <a class="button secondary" href="https://github.com/sukiy168/pcmis-intro-video/releases/tag/v1.0.0">
+          查看 GitHub Release
+        </a>
+      </div>
+
+      <p class="meta">
+        影片規格：H.264 / AAC，1600 x 900，長度約 13 分 10 秒。
+      </p>
+    </main>
+  </body>
+</html>
